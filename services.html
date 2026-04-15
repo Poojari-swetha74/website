@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>service page</title>
+
+<!-- Boxicons -->
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    text-decoration: none;
+}
+
+body {
+    background: #1f2a44;
+    color: #fff;
+}
+
+
+.header {
+    display: flex;
+     justify-content: space-between;
+     min-width: 100vw;
+    background-color: var(--first-bg-color);
+    padding:1rem 9%;
+    border: 2px solid #fff;
+    position: fixed;
+}
+
+.logo {
+   color: var(--text-color);
+   font-size: 20px;
+   font-weight: 600;
+}
+
+.navbar a {
+    color: var(--text-color);
+            justify-content: space-between ;
+            padding: 10px 16px;
+            font-weight: 700;
+            justify-content: space-around;
+            width: 45%;
+}
+
+.navbar a:hover {
+    color: #4db5ff;
+}
+
+
+.services {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.heading {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.heading span {
+    color: #4db5ff;
+}
+
+
+.services-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    
+}
+
+.service-box {
+    flex: 1;
+    background: #2c3654;
+    padding: 30px 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.service-box:hover {
+    transform: translateY(-10px);
+}
+
+.service-box i {
+    font-size: 50px;
+    color: #4db5ff;
+    margin-bottom: 20px;
+}
+
+.service-box h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.service-box p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #4db5ff;
+    color: #fff;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #3399dd;
+}
+
+@media (max-width: 900px) {
+    .services-container {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#" class="logo">Portfolio</a>
+    <nav class="navbar">
+        <a href="index.html" target="_blank">Home</a>
+        <a href="about.html" target="blank">About</a>
+        <a href="services.html" target="blank">Services</a>
+        <a href="myskills.html" target="blank">My Skills</a>
+        <a href="contact.html" target="blank">Contacts</a>
+    </nav>
+</header>
+
+<section class="services">
+    <h2 class="heading">My <span>Services</span></h2>
+
+    <div class="services-container">
+
+        <div class="service-box">
+            <i class='bx bx-code-alt'></i>
+            <h3>Web Development</h3>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Distinctio dolore delectus animi,
+                 mollitia, exercitationem dolores in sapiente veritatis odio ut quas sequi quod totam tempora quasi 
+                 dolorum earum eaque perspiciatis.</p>
+            <a href="#" class="btn">Read more</a>
+        </div>
+
+        <div class="service-box">
+            <i class='bx bx-data'></i>
+            <h3>Database Development</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error facere dolorum labore, velit soluta 
+                fugit consequatur? Illum quam inventore ut ea, iure, doloremque, velit laborum architecto quasi officia 
+                facilis aperiam.</p>
+            <a href="#" class="btn">Read more</a>
+        </div>
+
+        <div class="service-box">
+            <i class='bx bxl-python'></i>
+            <h3>Python Development</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem commodi quibusdam at totam omnis!
+                 Assumenda dolores nemo, labore ullam deserunt molestias distinctio magni, perferendis, alias deleniti 
+                 officia nam fugiat aperiam.</p>
+            <a href="#" class="btn">Read more</a>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

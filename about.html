@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>about page</title>
+
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #1f2a44;
+            color: #fff;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 80px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 16px;
+        }
+
+        .nav-links a:hover {
+            color: #4db5ff;
+        }
+
+        /* About Section */
+        .about {
+            padding: 60px 80px;
+        }
+
+        .about-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        /* Image */
+        .about-img img {
+            width: 300px;
+            border-radius: 20px;
+            border: 3px solid #4db5ff;
+            box-shadow: 0 0 20px #4db5ff;
+        }
+
+        /* Content */
+        .about-content h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .about-content h1 span {
+            color: #4db5ff;
+        }
+
+        .about-content h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .about-content p {
+            line-height: 1.6;
+            margin-bottom: 20px;
+            max-width: 500px;
+        }
+
+        /* Button */
+        .btn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background: linear-gradient(45deg, #4db5ff, #0077ff);
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            box-shadow: 0 0 15px #4db5ff;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .about-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .navbar {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+        header{
+            border: 2px solid white;
+            padding: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Portfolio</h2>
+            <ul class="nav-links">
+                <li><a href="index.html"  target="blank">Home</a></li>
+                <li><a href="about.html " target="blank">About</a></li>
+                <li><a href="services.html" target="blank">Services</a></li>
+                <li><a href="myskills.html"  target="blank">Skills</a></li>
+                <li><a href="contact.html" target="blank">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="about-container">
+
+            <!-- Image -->
+            <div class="about-img">
+                <img src="images\girl2.jpg" alt="profile">
+            </div>
+
+            <!-- Content -->
+            <div class="about-content">
+                <h1>About <span>Me</span></h1>
+                <h3>Frontend Developer</h3>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Similique facere fugit culpa pariatur autem rem, distinctio 
+                    id error laboriosam ex officiis doloribus veritatis qui, 
+                    numquam iusto repudiandae quis dignissimos quo!
+                </p>
+                <button class="btn">Read more</button>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
